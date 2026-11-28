@@ -35,6 +35,7 @@ came before them.
 | Alacritty | `alacritty/` |
 | Ghostty | `ghostty/` |
 | CMUX (via Ghostty config) | `ghostty/` |
+| Herdr (desktop) | `herdr/` |
 | Warp | `warp/` |
 | Superfile | `superfile/` |
 | iTerm2 | `iterm/` |
@@ -405,6 +406,29 @@ came before them.
 
 ---
 
+### Herdr (Desktop)
+
+1. Copy the theme into the Herdr desktop app's themes folder:
+
+   ```bash
+   mkdir -p ~/.config/herdr-app/themes
+   cp herdr/trey-material-darker.json ~/.config/herdr-app/themes/
+   ```
+
+   If you set `HERDR_APP_HOME`, use its `themes/` directory instead.
+
+2. In Herdr, open **Settings → Look** and select **trey material darker** under
+   **Dark**. The theme applies to the current layout in dark appearance.
+   You can also select it from the CLI using its filename stem:
+
+   ```bash
+   herdr-app do app.theme --name trey-material-darker
+   ```
+
+See the [Herdr desktop guide](https://herdr.dev/guide/) for more on app settings.
+
+---
+
 ### Warp
 
 1. Copy the theme file:
@@ -725,6 +749,7 @@ theme, set the plugin status back to **Disabled** in the same Plugins panel.
 | `xcode/Trey's Material Darker.xccolortheme` | Xcode color theme |
 | `alacritty/trey-material-darker.toml` | Alacritty terminal theme |
 | `ghostty/trey-material-darker` | Ghostty terminal theme |
+| `herdr/trey-material-darker.json` | Herdr desktop theme for the app and its terminals |
 | `warp/trey-material-darker.yaml` | Warp terminal theme |
 | `superfile/trey-material-darker.toml` | Superfile terminal file manager theme |
 | `iterm/trey-material-darker.itermcolors` | iTerm2 color preset |
